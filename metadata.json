@@ -1,0 +1,9 @@
+
+{
+  "name": "RecruitVibe: AI Video Introductions",
+  "description": "A high-end recruitment platform for candidates to record video introductions with AI-powered feedback on their performance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
